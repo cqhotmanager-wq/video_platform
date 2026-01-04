@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+sqlmodel
+psycopg2-binary
+python-multipart
+funasr
+modelscope
+torch
+soundfile
+pydub
+moviepy
+pysrt
+langchain-openai
+langchain
+scipy
+aiofiles
+python-dotenv
